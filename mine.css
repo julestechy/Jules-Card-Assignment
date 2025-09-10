@@ -102,3 +102,18 @@ button:hover {
 .card button {
   align-self: center;
 }
+
+@media screen and (max-width: 400px) {
+  .container {
+    flex-wrap: wrap;
+    flex-direction: column;
+    max-width: 90%;
+  }
+  .card {
+    text-align: center;
+  }
+
+  .card button {
+    align-self: center;
+  }
+}
