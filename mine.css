@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,700&family=Lexend+Deca&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 95%);
+}
+
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  border-radius: 20px;
+}
+.container {
+  background-color: azure;
+  width: 900px;
+  display: flex;
+}
+
+.sedans {
+  background-color: hsl(31, 77%, 52%);
+}
+
+.suvs {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+}
+
+.card {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h2 {
+  color: hsl(0, 0%, 95%);
+  font-family: "Big Shoulders";
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  color: hsl(0, 0%, 100%, 0.75);
+  font-family: "Lexend Deca";
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 5rem;
+}
+
+img {
+  width: 60px;
+  margin-bottom: 2rem;
+}
+
+button {
+  border-radius: 80px;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 1s ease;
+  width: 9rem;
+  padding: 0.8rem 0.8rem;
+}
+
+button:hover {
+  background-color: inherit;
+}
+
+.sedans > button {
+  color: hsl(31, 77%, 52%);
+}
+.suvs > button {
+  color: hsl(184, 100%, 22%);
+}
+.luxury > button {
+  color: hsl(179, 100%, 13%);
+}
+
+/* Mobile view */
+/* @media (max-width: 375px) { */
+*/ .container {
+  flex-direction: column;
+  max-width: 90%;
+}
+
+.card {
+  text-align: center;
+}
+
+.card button {
+  align-self: center;
+}
